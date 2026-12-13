@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@import 'vibe-design/theme.css';
+
+/*
+  Image Studio ne définit que ses couleurs de données (une famille = une couleur : un modèle) ; tout le reste vient de Vibe Design.
+  Palette catégorielle lisible par les daltoniens, dans un ordre fixe ; un ton plus franc en clair.
+*/
+:root {
+  --m-15: #338ced;   /* gpt-image-1.5 */
+  --m-1: #00a888;    /* gpt-image-1 */
+  --m-mini: #d28e05; /* gpt-image-1-mini */
+  --m-text: #e24d8b; /* réponses texte */
+  --m-other: #5d6b78;
+}
+:root[data-theme='light'] {
+  --m-15: #257de0;
+  --m-1: #008f74;
+  --m-mini: #b77a00;
+  --m-text: #d63a7c;
+  --m-other: #8a98a6;
+}
+
+/* Objectif : bague du diaphragme qui tourne lentement, damier sous les images transparentes. */
+.lens-spin { animation: lens-spin 60s linear infinite; }
+@keyframes lens-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .lens-spin { animation: none; } }
+.checker {
+  background-color: var(--panel-2);
+  background-image: conic-gradient(var(--line-soft) 25%, transparent 0 50%, var(--line-soft) 0 75%, transparent 0);
+  background-size: 16px 16px;
+}
