@@ -12,7 +12,7 @@ Texte et images de référence en entrée, `gpt-image-*` en sortie, des réponse
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-2b4593?logo=typescript&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-gpt--image-412991?logo=openai&logoColor=white)
 ![Auto-hébergé](https://img.shields.io/badge/auto--h%C3%A9berg%C3%A9-Docker-2f7a4d?logo=docker&logoColor=white)
-[![Vibe Design](https://img.shields.io/badge/Vibe%20Design-1.6.0-0ea5e9)](https://github.com/AymericLeFeyer/vibe-design)
+[![Vibe Design](https://img.shields.io/badge/Vibe%20Design-1.9.0-0ea5e9)](https://github.com/AymericLeFeyer/vibe-design)
 
 <br/>
 
